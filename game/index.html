@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Deck — a roguelike deckbuilder aboard a ghost ship</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #071826; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; cursor: pointer; box-shadow: 0 0 60px rgba(0,0,0,0.7); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tidebound Deck: a roguelike deckbuilder. Fight boarding parties with cards, read enemy intents, chart a branching map of rooms, and sink the Admiral of the Deep."></canvas>
+<p id="status" role="status" aria-live="polite">Tidebound Deck — click Start the Run, choose rooms on the map, play cards with mouse or keys 1 to 5, end turn with E.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
